@@ -24,6 +24,7 @@ An AI coding agent should first read [Site Setup](standards/site-setup.md), then
 
 - [Cloudflare](playbooks/cloudflare.md) — Workers Static Assets, custom domains, `www`, HTTPS, preview hostname exposure, DNS, page redirects, and available 404 analytics.
 - [GitHub](playbooks/github.md) — source-control integration, non-blocking GitHub Actions, run artifacts, and repository practices.
+- [Interactive Data Applications](playbooks/interactive-data-applications.md) — stable controls, local data updates, shareable state, and maintainable interactive research interfaces.
 
 **Read the relevant playbooks even for other platforms when useful:** they reveal functional requirements and lessons learned. Then identify equivalent capabilities on the target system, adapt appropriately, and verify. **Never assume another platform supports identical files, commands, dashboard controls, or behavior.** Preserve details from platform experience without elevating them to universal requirements.
 
